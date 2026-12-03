@@ -1,38 +1,68 @@
 # ¡Hola! Soy Carlos Eduardo 👋
 
-### Desarrollador de Software | Python · FastAPI · JavaScript
+### Desarrollador de Software | Backend · Automatización · Desarrollo web
 
-Tecnólogo en Análisis y Desarrollo de Software, enfocado en crear aplicaciones, automatizar procesos y desarrollar soluciones tecnológicas que faciliten el trabajo de las personas y las organizaciones.
+Tecnólogo en Análisis y Desarrollo de Software – SENA. Me enfoco en desarrollar aplicaciones, APIs y automatizaciones que simplifiquen procesos y aporten soluciones prácticas.
 
-### 🚀 Sobre mí
+## 🚀 Sobre mí
 
 - 🎓 Tecnólogo en Análisis y Desarrollo de Software – SENA.
-- 💻 Desarrollo de aplicaciones y automatización de procesos.
-- ⚙️ Experiencia práctica en digitalización y gestión documental.
-- 🔍 Interés en backend, desarrollo web, APIs y soluciones eficientes.
-- 🌱 En constante aprendizaje y mejora de mis habilidades.
+- ⚙️ Desarrollo backend, APIs REST y automatización de procesos.
+- 🗂️ Experiencia práctica en digitalización y gestión documental.
+- 💻 Desarrollo independiente de aplicaciones y soluciones para clientes particulares.
+- 🌱 En constante aprendizaje y mejora de buenas prácticas de desarrollo.
 
-### 🛠️ Tecnologías y herramientas
+## 🛠️ Tecnologías y herramientas
 
-**Lenguajes:** Python, JavaScript, SQL, HTML5, CSS3.
+**Lenguajes:** Python · JavaScript · SQL · HTML · CSS
 
-**Backend:** FastAPI, Node.js.
+**Backend:** FastAPI · Node.js · Express
 
-**Frontend y móvil:** Vue.js, React Native, jQuery.
+**Frontend y móvil:** Vue.js · React Native · jQuery
 
-**Bases de datos:** MySQL, MongoDB.
+**Bases de datos:** MySQL · MongoDB
 
-**Herramientas:** Git, GitHub, VS Code, Postman.
+**Herramientas:** Git · GitHub · VS Code · Postman
 
-### 💼 Experiencia
+## 📌 Proyectos destacados
 
-- **ACUASAN – Etapa práctica SENA:** apoyo en soluciones de software, digitalización y automatización de procesos administrativos.
+### Sistema de inventario
+Aplicación organizada en dos repositorios: frontend en Vue 3 y backend API REST con Node.js, Express y MongoDB.
+
+- [Frontend — INVENTARIOF](https://github.com/CarlosEduardoNino/INVENTARIOF)
+- [Backend — INVENTARIO](https://github.com/CarlosEduardoNino/INVENTARIO)
+
+### Otros proyectos
+- [factusb](https://github.com/CarlosEduardoNino/factusb) — proyecto backend.
+- [GASTOS](https://github.com/CarlosEduardoNino/GASTOS) — proyecto de gestión de gastos.
+- [HOTEL](https://github.com/CarlosEduardoNino/HOTEL) — proyecto frontend.
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarlosEduardoNino&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estadísticas de GitHub de Carlos" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosEduardoNino&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más utilizados" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=CarlosEduardoNino&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+</p>
+
+## 🐍 Actividad de contribuciones
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CarlosEduardoNino/CarlosEduardoNino/output/github-contribution-grid-snake.svg" alt="Animación de contribuciones de GitHub" />
+</p>
+
+## 💼 Experiencia
+
+- **ACUASAN — Etapa práctica SENA:** apoyo en soluciones de software, digitalización y automatización de procesos administrativos.
 - **Desarrollo independiente:** creación de aplicaciones y automatización de procesos para clientes particulares.
 
-### 🎯 Objetivo profesional
+## 🎯 Objetivo profesional
 
-Desarrollar soluciones de software funcionales, seguras y escalables, aplicando buenas prácticas de programación y aprendizaje continuo.
+Crear soluciones de software funcionales, seguras y mantenibles, aplicando buenas prácticas, pensamiento lógico y aprendizaje continuo.
 
-### 📫 Contacto
+## 📫 Contacto
 
-- GitHub: [CarlosEduardoNino](https://github.com/CarlosEduardoNino)
+- GitHub: [@CarlosEduardoNino](https://github.com/CarlosEduardoNino)
