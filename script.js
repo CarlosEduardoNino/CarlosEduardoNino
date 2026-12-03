@@ -21,3 +21,16 @@ nav?.querySelectorAll('a').forEach((link) => {
 
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Permite cerrar el menú móvil con Escape.
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && nav?.classList.contains('open')) {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Abrir menú');
+    if (menuToggle) {
+      menuToggle.textContent = '☰';
+      menuToggle.focus();
+    }
+  }
+});
