@@ -51,7 +51,11 @@ Aplicación organizada en dos repositorios: frontend en Vue 3 y backend API REST
 ## 🐍 Actividad de contribuciones
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CarlosEduardoNino/CarlosEduardoNino/output/github-contribution-grid-snake.svg" alt="Animación de contribuciones de GitHub" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarlosEduardoNino/CarlosEduardoNino/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CarlosEduardoNino/CarlosEduardoNino/output/github-contribution-grid-snake.svg" />
+    <img alt="Animación de contribuciones de GitHub" src="https://raw.githubusercontent.com/CarlosEduardoNino/CarlosEduardoNino/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ## 💼 Experiencia
